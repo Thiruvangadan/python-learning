@@ -17,3 +17,9 @@ print(type(a))
 b = int(input("Enter a value : "))
 print(type(b))
 
+
+x = 15
+y = 12
+res = x + y
+print(res)
+
