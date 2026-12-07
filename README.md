@@ -1,8 +1,8 @@
-# Python Learning Hub 🐍
+# Python Learning Hub 
 
 A structured journey through Python, from beginner fundamentals to advanced concepts, with practical examples, exercises, projects, and interview preparation.
 
-## 📖 About This Repository
+## About This Repository
 
 This repository documents my journey of learning Python in a structured and practical way.
 
@@ -10,7 +10,7 @@ The goal is not just to learn Python syntax, but to understand how the language 
 
 Topics are organized progressively, starting with fundamental programming concepts and moving towards intermediate and advanced Python.
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 - Build a strong foundation in Python programming.
 - Understand Python's built-in data structures and functions.
@@ -20,7 +20,7 @@ Topics are organized progressively, starting with fundamental programming concep
 - Practice writing clean, readable, and reusable code.
 - Prepare for technical interviews.
 
-## 📚 Topics Covered
+## Topics Covered
 
 | Section | Topics |
 |---|---|
@@ -35,7 +35,7 @@ Topics are organized progressively, starting with fundamental programming concep
 | Projects | Practical Python Applications |
 | Interview Preparation | Conceptual and Coding Questions |
 
-## 🧑‍💻 Documentation Format
+## Documentation Format
 
 Each topic aims to include:
 
@@ -48,14 +48,14 @@ Each topic aims to include:
 - Practice exercises.
 - Frequently asked interview questions.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Python
 - Visual Studio Code
 - Git
 - GitHub
 
-## 📈 Progress
+## Progress
 
 This repository is continuously updated as new concepts are learned, practiced, and documented.
 
