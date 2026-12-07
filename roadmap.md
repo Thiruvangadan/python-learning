@@ -6,7 +6,7 @@ A structured roadmap to learning Python from absolute beginner to advanced level
 
 ---
 
-## 01. Python Fundamentalsshi
+## 01. Python Fundamentals
 
 - [ ] Introduction to Python
 
