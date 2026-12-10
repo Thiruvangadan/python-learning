@@ -203,7 +203,7 @@ Invalid names:
 | Type | Convention | Example |
 |---|---|---|
 | Variable | snake_case | `user_name` |
-| Function | snake_case | `calculate_total()` |
+| Function | snake_case() | `calculate_total()` |
 | Class | PascalCase | `StudentDetails` |
 | Constant | UPPER_SNAKE_CASE | `MAX_LIMIT` |
 
