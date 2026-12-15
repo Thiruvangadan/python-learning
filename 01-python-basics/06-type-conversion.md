@@ -416,4 +416,3 @@ Notice that `input()` returns a string, even when the user enters a number. We e
 
 ---
 
-**Next Topic:** Input and Output in Python
