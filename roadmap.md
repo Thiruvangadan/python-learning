@@ -8,7 +8,7 @@ A structured roadmap to learning Python from absolute beginner to advanced level
 
 ## 01. Python Fundamentals
 
-- [ ] Introduction to Python
+- [-] Introduction to Python
 
   - [ ] What is Python?
   - [ ] History and evolution of Python
@@ -16,7 +16,7 @@ A structured roadmap to learning Python from absolute beginner to advanced level
   - [ ] Python vs other programming languages
   - [ ] Python implementations: CPython, PyPy, etc.
 
-- [ ] Installation and Development Environment
+- [-] Installation and Development Environment
 
   - [ ] Installing Python
   - [ ] Checking Python and pip versions
@@ -25,7 +25,7 @@ A structured roadmap to learning Python from absolute beginner to advanced level
   - [ ] Interactive Python shell (REPL)
   - [ ] Understanding Python files and extensions
 
-- [ ] Python Syntax
+- [-] Python Syntax
 
   - [ ] Indentation and code blocks
   - [ ] Comments
@@ -33,7 +33,7 @@ A structured roadmap to learning Python from absolute beginner to advanced level
   - [ ] Keywords and identifiers
   - [ ] Basic coding conventions
 
-- [ ] Variables and Constants
+- [-] Variables and Constants
 
   - [ ] Variables and assignment
   - [ ] Naming conventions
