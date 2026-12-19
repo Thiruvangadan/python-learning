@@ -41,7 +41,7 @@ A structured roadmap to learning Python from absolute beginner to advanced level
   - [ ] Constants and naming conventions
   - [ ] Dynamic typing
 
-- [ ] Data Types
+- [-] Data Types
 
   - [ ] Numeric types: int, float, complex
   - [ ] Boolean
